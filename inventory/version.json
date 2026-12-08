@@ -1,4 +1,20 @@
 {
   "version": "1.0.176",
-  "downloadLink": "https://github.com/alhwas/my-apps/releases/download/v1.0.14/Inventory-1.0.176.apk"
+  "downloadLink": "https://github.com/alhwas/my-apps/releases/download/v1.0.15/inventory-v1.0.176.apk",
+  "notes": [
+    "قسم «قائمة الفحص»: فحص بثلاث خطوات (النوع، المجموعات، المشاركون)",
+    "لكل جزء: يعمل، معطل (بالسبب والخطورة)، أو لا ينطبق، مع تقرير PDF",
+    "إرفاق الفحص مع تسليم الشفت",
+    "عرض الصور بشكل جديد: تكبير وتنزيل",
+    "صور قوائم الفحص تظهر في كل الأجهزة",
+    "تحسين الاتصال بالخادم وتقليل الطلبات"
+  ],
+  "notes_en": [
+    "New Checklists tab: three-step check (type, groups, crew)",
+    "Each part: OK, Faulty (reason and severity) or N/A, with a PDF report",
+    "Attach a check to a shift handover",
+    "New photo viewer: zoom and download",
+    "Checklist photos show on every device",
+    "Smarter server connection with fewer requests"
+  ]
 }
