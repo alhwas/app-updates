@@ -1,4 +1,21 @@
 {
-  "version": "1.0.2",
-  "downloadLink": "https://github.com/alhwas/my-apps/releases/download/v1.0.2/Jadwalti-1.0.2.apk"
+  "version": "1.0.3",
+  "versionCode": 4,
+  "downloadLink": "https://github.com/alhwas/my-apps/releases/download/v1.0.3/Jadwalti-1.0.3.apk",
+  "notes": [
+    "ويدجت جديد للشاشة الرئيسية: دوامك الآن أو القادم ووقته وموعد العودة، بلون اليوم",
+    "أوقات يوم الوصول ويوم التحويل صارت مطابقة للنظام المتكامل: الاستلام حتى 8:00 م، والتحويل نهار حتى 2:00 م ثم ليل 8:00 م",
+    "مناسبات أكثر: عاشوراء، الإسراء والمعراج، يوم تولّي السلطان، يوم النهضة، يوم المرأة العُمانية، واليوم الوطني 20 و21 نوفمبر",
+    "شارة «إجازة رسمية» و«عُمانية» على المناسبات، وتحديثها من الإنترنت مرة في الأسبوع",
+    "إصلاح جلب المناسبات من الإنترنت، وتصحيح الهجري يحرّك المناسبات معه",
+    "نافذة «ما الجديد» بعد كل تحديث"
+  ],
+  "notes_en": [
+    "New home-screen widget: your current or next shift, its time and your return date, in the day's colour",
+    "Arrival and switch days now match the integrated system: take over until 8:00 PM; switch day is days until 2:00 PM then nights from 8:00 PM",
+    "More occasions: Ashura, Isra & Mi'raj, Accession Day, Renaissance Day, Omani Women's Day, and National Day on 20–21 November",
+    "«Public holiday» and «Omani» tags on occasions, updated online once a week",
+    "Fixed fetching occasions online; the Hijri correction now moves occasions too",
+    "A «What's new» window after each update"
+  ]
 }
