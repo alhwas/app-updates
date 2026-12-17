@@ -1,20 +1,20 @@
 {
-  "version": "1.0.176",
-  "downloadLink": "https://github.com/alhwas/my-apps/releases/download/v1.0.15/inventory-v1.0.176.apk",
+  "version": "1.0.177",
+  "downloadLink": "https://github.com/alhwas/my-apps/releases/download/v1.0.19/inventory-1.0.177.apk",
   "notes": [
-    "قسم «قائمة الفحص»: فحص بثلاث خطوات (النوع، المجموعات، المشاركون)",
-    "لكل جزء: يعمل، معطل (بالسبب والخطورة)، أو لا ينطبق، مع تقرير PDF",
-    "إرفاق الفحص مع تسليم الشفت",
-    "عرض الصور بشكل جديد: تكبير وتنزيل",
-    "صور قوائم الفحص تظهر في كل الأجهزة",
-    "تحسين الاتصال بالخادم وتقليل الطلبات"
+    "«جدول دوامي» بتصميم جديد: بطاقة يومك برسمة وعدّاد، وشريط الدورة، ومن على الدوام الآن",
+    "التقويم بأشرطة أسابيع ملوّنة، مع التاريخ الهجري (أم القرى) وزر تصحيحه، وإحصائيات الشهر",
+    "المناسبات الإسلامية والعُمانية كاملة، مع شارة «إجازة رسمية»",
+    "تنبيهات دوام تختار توقيتها: قبل البداية والنهاية، حالة الغد، بداية الإجازة، قبل العودة، ووقت الذهاب للعمل",
+    "نوع إشعار جديد «المناسبات» صباح كل مناسبة",
+    "تقرير المخزون للطباعة والصورة بجدول مرتب: ملخص، ترقيم، والحالة لكل صنف"
   ],
   "notes_en": [
-    "New Checklists tab: three-step check (type, groups, crew)",
-    "Each part: OK, Faulty (reason and severity) or N/A, with a PDF report",
-    "Attach a check to a shift handover",
-    "New photo viewer: zoom and download",
-    "Checklist photos show on every device",
-    "Smarter server connection with fewer requests"
+    "Redesigned «My schedule»: today's card with a picture and countdown, the cycle strip, and who's on duty now",
+    "Calendar with coloured week ribbons, Hijri dates (Umm al-Qura) with a correction button, and month stats",
+    "All Islamic and Omani occasions, tagged «Public holiday»",
+    "Shift alerts with your own timing: before start and end, tomorrow's shift, leave start, before return, and time to head to work",
+    "A new «Occasions» notification on the morning of each occasion",
+    "Inventory print and image report as a clean table: summary, numbering and status for each item"
   ]
 }
