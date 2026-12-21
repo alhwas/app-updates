@@ -1,8 +1,11 @@
 {
-  "version": "1.0.6",
-  "versionCode": 7,
-  "downloadLink": "https://github.com/alhwas/my-apps/releases/download/v1.0.23/Jadwalti.1.0.6.apk",
+  "version": "1.0.7",
+  "versionCode": 8,
+  "downloadLink": "<ضع هنا رابط الملف الموقّع 1.0.7 بعد رفعه>",
   "notes": [
+    "إصلاح تنزيل التحديث وتثبيته: يُنزَّل التحديث من داخل التطبيق إلى التخزين الخاص ثم يفتح مثبّت النظام مباشرة، فيزول تعارض التنزيل الخارجي وحظر Play Protect عبر مدير التنزيلات.",
+    "خيار ألوان التقويم «موحّد/مُتدرّج» من أيقونة الألوان أعلى التقويم: الموحّد يلوّن الدوام كله بالأصفر-العنبري والإجازة كلها بالأخضر ويُحفظ اختيارك تلقائيًا، والعدّادات السفلية تتبع الوضع نفسه",
+    "ضبط ألوان 1.0.6: أرقام الأيام بيضاء دائمًا في الوضعين وداخل الشهر وخارجه، مع تغميق طرف تدرّج الموحّد الفاتح",
     "«التقويم الكامل» يفتح دائمًا على الشهر الحالي ويحدد اليوم، حتى لو تصفحت شهورًا أخرى من قبل",
     "زر «رجوع إلى اليوم» يظهر تحت اسم الشهر عندما تتصفح شهرًا آخر",
     "إصلاح التبديل بين الهجري والميلادي: يبقى اليوم المحدد ظاهرًا في الاتجاهين",
@@ -10,6 +13,9 @@
     "تلميح يعرّفك بمكان «جدول دوامي» وأيقونة الإشعارات، ونبض خفيف للأيقونتين حتى تستخدمهما أول مرة"
   ],
   "notes_en": [
+    "Fix for update download and install: updates now download inside the app to private storage and open the system installer directly, removing the external download-manager conflict and the Play Protect block.",
+    "Calendar colour choice «Unified/Graduated» from the colour icon at the top of the calendar: Unified colours all duty days amber and all leave green and saves your choice automatically, and the bottom counters follow the same mode",
+    "1.0.6 colour tuning: day numbers are now always white in both modes, inside and outside the month, with a deeper light end to the unified gradient",
     "The full calendar now always opens on the current month with today selected, even if you browsed other months before",
     "A «Back to today» button appears under the month name when you browse another month",
     "Fixed switching between Hijri and Gregorian: the selected day stays visible both ways",
