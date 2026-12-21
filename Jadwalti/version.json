@@ -1,7 +1,7 @@
 {
   "version": "1.0.7",
   "versionCode": 8,
-  "downloadLink": "https://github.com/alhwas/my-apps/releases/download/v1.0.26/jadwalti.1.0.7.apk",
+  "downloadLink": "https://github.com/alhwas/my-apps/releases/download/v1.0.27/jadwalti-1.0.7.apkCloudflare",
   "notes": [
     "إصلاح تنزيل التحديث وتثبيته: يُنزَّل التحديث من داخل التطبيق إلى التخزين الخاص ثم يفتح مثبّت النظام مباشرة، فيزول تعارض التنزيل الخارجي وحظر Play Protect عبر مدير التنزيلات.",
     "خيار ألوان التقويم «موحّد/مُتدرّج» من أيقونة الألوان أعلى التقويم: الموحّد يلوّن الدوام كله بالأصفر-العنبري والإجازة كلها بالأخضر ويُحفظ اختيارك تلقائيًا، والعدّادات السفلية تتبع الوضع نفسه",
